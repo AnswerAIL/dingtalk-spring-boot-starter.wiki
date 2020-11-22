@@ -14,4 +14,4 @@
 &nbsp;
 
 ## 升级文档
-- [DingTalk 2.x升级到DingTalk 3.x](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Upgrade--docs-for-2.x-to-3.x)
+- [DingTalk 2.x升级到DingTalk 3.x](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Upgrade-docs-for-2.x-to-3.x)
