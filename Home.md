@@ -7,11 +7,11 @@
 
 &nbsp;
 
-## 升级文档
-- [DingTalk 2.x升级到DingTalk 3.x](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Upgrade--docs-for-2.x-to-3.x)
-
-&nbsp;
-
 ## 快速入门文档
 - [Getting Started V1.x](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Getting-Started-V1.x)
 - [Getting Started V2.x](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Getting-Started-V2.x)
+
+&nbsp;
+
+## 升级文档
+- [DingTalk 2.x升级到DingTalk 3.x](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Upgrade--docs-for-2.x-to-3.x)
