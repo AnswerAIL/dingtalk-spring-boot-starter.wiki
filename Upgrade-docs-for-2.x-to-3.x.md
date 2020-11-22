@@ -32,22 +32,4 @@ public class GlobalDingerConfigHandler implements DingerConfigHandler {
 }
 ```
 
-**系统为AlgorithmHandler提供四种算法实现**
-
-- **DefaultHandler**： 返回默认使用的机器人账号
-- **DingerHandler**： [钉钉机器人发送消息频率限制算法-每个机器人每分钟最多发送20条](https://ding-doc.dingtalk.com/doc#/serverapi3/pghqkk)
-  - 每分钟发送次数可通过启动参数进行更改`-Dmulti.dinger.minute.limit.count=10`
-  - eg：` java -Dmulti.dinger.minute.limit.count=10 -jar service.jar`
-- **RandomHandler**： 随机选择算法
-- **RoundRobinHandler**： 轮询算法
-- **自定义算法**
-
-```java
-public class CustomAlgorithmHandler implements AlgorithmHandler {
-    @Override
-    public DingerConfig handler(List<DingerConfig> dingerConfigs, DingerConfig defaultDingerConfig) {
-        // 多机器人使用逻辑代码...
-        return dingerConfigs.get(1);
-    }
-}
-```
+> **[系统为AlgorithmHandler提供四种算法实现](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Docs-for-DingTalk-3.x#%E7%B3%BB%E7%BB%9F%E9%BB%98%E8%AE%A4%E5%9B%9B%E7%A7%8Dalgorithmhandler%E7%AE%97%E6%B3%95)**
