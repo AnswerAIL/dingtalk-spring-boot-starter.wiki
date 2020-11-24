@@ -1,5 +1,10 @@
 # Welcome to the dingtalk-spring-boot-starter wiki!
 
+## 变更日志
+ - [版本变更日志](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dingtalk-Upgrade-Log)
+
+&nbsp;
+
 ## 版本使用文档
 - [DingTalk 1.x 使用文档](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Docs-for-DingTalk-1.x)
 - [DingTalk 2.x 使用文档](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Docs-for-DingTalk-2.x)
