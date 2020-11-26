@@ -38,23 +38,9 @@
     <dependency>
         <groupId>com.github.answerail</groupId>
         <artifactId>dingtalk-spring-boot-starter</artifactId>
-        <version>${answerail-dingtalk.version}</version>
-    </dependency>
-
-    <!-- 同时需引入okhttp3依赖, 2.0.2版本及之后无需引入 -->
-    <dependency>
-        <groupId>com.squareup.okhttp3</groupId>
-        <artifactId>okhttp</artifactId>
-        <version>3.10.0</version>
+        <version>3.0.0-RELEASE</version>
     </dependency>
 ```
-**answerail-dingtalk.version 2.0目前支持版本，`推荐使用最新版`**
- - 2.0.0-RELEASE
- - 2.0.1-RELEASE
- - 2.0.2-RELEASE
- - 2.0.3-RELEASE
- - 2.0.4-RELEASE
- - 2.0.5-RELEASE
  
 
 &nbsp;
