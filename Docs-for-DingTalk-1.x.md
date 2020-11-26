@@ -8,36 +8,12 @@
 
 ## 引入maven依赖
 ```xml
-    <!-- 方式1： 本地jar包 -->
     <dependency>
         <groupId>com.github.answerail</groupId>
         <artifactId>dingtalk-spring-boot-starter</artifactId>
-        <version>1.0.5-RELEASE</version>
-        <scope>system</scope>
-        <systemPath>${project.basedir}/lib/dingtalk-spring-boot-starter-1.0.5-RELEASE.jar</systemPath>
-    </dependency>
-    
-    <!-- 方式2： 拉取maven仓库获取jar -->
-    <dependency>
-        <groupId>com.github.answerail</groupId>
-        <artifactId>dingtalk-spring-boot-starter</artifactId>
-        <version>${answerail-dingtalk.version}</version>
-    </dependency>
-
-
-    <!-- 同时需引入okhttp3依赖 -->
-    <dependency>
-        <groupId>com.squareup.okhttp3</groupId>
-        <artifactId>okhttp</artifactId>
-        <version>3.10.0</version>
+        <version>3.0.0-RELEASE</version>
     </dependency>
 ```
-**answerail-dingtalk.version V1.0目前支持版本，`推荐使用最新版(可以使用2.0版本)`**
- - 1.0.1-RELEASE
- - 1.0.2-RELEASE
- - 1.0.3-RELEASE
- - 1.0.4-RELEASE
- - 1.0.5-RELEASE
 
 ***
 &nbsp;
