@@ -5,7 +5,7 @@
 <dependency>
     <groupId>com.github.answerail</groupId>
     <artifactId>dingtalk-spring-boot-starter</artifactId>
-    <version>2.0.5-RELEASE</version>
+    <version>3.0.0-RELEASE</version>
 </dependency>
 ```
 
