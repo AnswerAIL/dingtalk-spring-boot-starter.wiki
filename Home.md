@@ -1,5 +1,11 @@
 # Welcome to the dingtalk-spring-boot-starter wiki!
 
+## 环境要求 
+ - SpringBoot版本： 2.0.3.RELEASE及以上
+ - JDK版本： 1.8及以上
+
+&nbsp;
+
 ## 变更日志
  - [版本变更日志](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dingtalk-Upgrade-Log)
 
