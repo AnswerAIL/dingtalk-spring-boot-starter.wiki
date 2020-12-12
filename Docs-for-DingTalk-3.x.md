@@ -271,3 +271,4 @@ public class AppInit implements InitializingBean {
 
 }
 ```
+- 此功能在3.1.0-RELEASE及以上版本支持
