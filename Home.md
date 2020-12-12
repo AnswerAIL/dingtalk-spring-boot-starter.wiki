@@ -1,10 +1,10 @@
 # Welcome to the dingtalk-spring-boot-starter wiki!
 
 ## 环境要求 
- - SpringBoot版本： SpringBoot 2.x(建议`2.1.5.RELEASE及以上`)
+ - SpringBoot版本： SpringBoot 2.x(建议`springboot 2.1.5.RELEASE及以上`)
  - JDK版本： 1.8及以上
 
-> SpringBoot 1.x请使用 3.0.0-SP1 版本(建议`1.3.1.RELEASE`及以上版本)
+> SpringBoot 1.x请使用 3.0.0-SP1 版本(建议`springboot 1.3.1.RELEASE`及以上版本)
 
 &nbsp;
 
