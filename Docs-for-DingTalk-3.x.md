@@ -1,6 +1,6 @@
 # DingTalk 3.x使用文档
 
-由于[钉钉机器人对发送消息的频率做了限制-每个机器人每分钟最多发送20条](https://ding-doc.dingtalk.com/doc#/serverapi3/pghqkk)，为了预防这种限制可能导致消息发送失败的问题，因此推出3.x版本。
+由于[钉钉机器人对发送消息的频率做了限制-每个机器人每分钟最多发送20条](https://ding-doc.dingtalk.com/doc#/serverapi3/pghqkk)，为了解决这种限制可能导致消息发送失败的问题，因此发布3.x版本。
 
 &nbsp;
 
