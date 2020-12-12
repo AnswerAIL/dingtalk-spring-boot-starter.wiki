@@ -266,6 +266,7 @@ public class AppInit implements InitializingBean {
 ## 补充说明
 ### 自定义InitializingBean中使用多钉钉机器人
 ```java
+@Component
 @DependsOn(AlgorithmHandler.MULTI_DINGER_PRIORITY_EXECUTE)
 public class AppInit implements InitializingBean {
 
