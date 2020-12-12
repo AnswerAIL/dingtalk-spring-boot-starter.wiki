@@ -14,4 +14,6 @@
 | - [2.0.4](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/2.0.4-RELEASE) | 2020-10-18 | M fixed [Issues #3](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/3) && 部分存在缺陷  |
 | - [2.0.5](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/2.0.5-RELEASE) | 2020-11-11 | + 支持动态配置机器人信息  |
 | **DingTalk 3.x** | - | [V3.X使用文档](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Docs-for-DingTalk-3.x) |
-| - [3.0.0](https://github.com/AnswerAIL/dingtalk-spring-boot-starter) | 2020-11-22 | + 支持多机器人配置切换  |
+| - [3.0.0](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/3.0.0-RELEASE) | 2020-11-22 | + 支持多机器人配置切换  |
+| - [3.0.0-SP1](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/3.0.0-SP1) | 2020-12-12 | + 适配springboot1.x版本  |
+| - [3.1.0](https://github.com/AnswerAIL/dingtalk-spring-boot-starter) | 2020-12-12 | M 完善多机器人配置功能<br /> M 使用springboot内置的工具jackson |
