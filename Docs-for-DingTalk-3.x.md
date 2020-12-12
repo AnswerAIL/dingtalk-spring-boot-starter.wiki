@@ -57,7 +57,7 @@ public class CustomAlgorithmHandler implements AlgorithmHandler {
  <dependency>
      <groupId>com.github.answerail</groupId>
      <artifactId>dingtalk-spring-boot-starter</artifactId>
-     <version>3.0.0-RELEASE</version>
+     <version>3.1.0-RELEASE</version>
 </dependency>
 ```
 
