@@ -109,7 +109,7 @@ public class GlobalDingerConfigHandler implements DingerConfigHandler {
         ArrayList<DingerConfig> dingerConfigs = Lists.newArrayList();
         dingerConfigs.add(new DingerConfig("tokenId1", "secret1"));
         dingerConfigs.add(new DingerConfig("tokenId2", "secret2"));
-		// ...
+	// ...
         return dingerConfigs;
     }
 
@@ -214,7 +214,7 @@ public class UserDingerConfigHandler implements DingerConfigHandler {
 
     @Override
     public Class<? extends AlgorithmHandler> algorithmHandler() {
-		// 采用钉钉发送频率限制算法
+	// 采用钉钉发送频率限制算法
         return DingerHandler.class;
     }
 }
