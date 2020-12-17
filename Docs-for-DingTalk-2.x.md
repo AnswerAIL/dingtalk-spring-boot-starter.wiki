@@ -83,7 +83,7 @@ public class Application {
 &nbsp;
 
 ## Dinger层
-<h3>说明： **`注解方式` 和 `xml配置方式` 两者选其一即可**</h3>
+<h3>说明： `注解方式` 和 `xml配置方式` 两者选其一即可</h3>
 
 ### 注解方式
 
