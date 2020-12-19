@@ -34,6 +34,7 @@
 
 ***
 > **钉钉机器人配置信息优先级**： @DingerText | @DingerMarkdown | XML > @DingerConfiguration > ***.yml | ***.properties
+> 异步配置如果没有显示指定，则使用上一级配置，以此类推。 Dingtalk 3.x支持多机器人配置后, 多机器人配置中的信息优先级最高。
 ***
 
 ## jar包依赖
