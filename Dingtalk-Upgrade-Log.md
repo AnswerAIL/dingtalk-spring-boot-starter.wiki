@@ -16,7 +16,8 @@
 | - [2.0.5](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/2.0.5-RELEASE) | 2020-11-11 | + 支持动态配置机器人信息(`DingerHelper.assignDinger`)  |
 | **DingTalk 3.x** | - | [V3.X使用文档](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Docs-for-DingTalk-3.x) |
 | - [3.0.0](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/3.0.0-RELEASE) | 2020-11-22 | + 支持多机器人配置切换  |
-| - [3.1.0](https://github.com/AnswerAIL/dingtalk-spring-boot-starter) | 2020-12-12 | M 完善多机器人配置功能<br /> M 使用springboot内置序列化工具jackson |
+| - [3.1.0](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/3.1.0-RELEASE) | 2020-12-12 | M 完善多机器人配置功能<br /> M 使用springboot内置序列化工具jackson |
+| - [3.1.1](https://github.com/AnswerAIL/dingtalk-spring-boot-starter) | 2020-12-20 | + 支持devtools |
 
 &nbsp;
 
