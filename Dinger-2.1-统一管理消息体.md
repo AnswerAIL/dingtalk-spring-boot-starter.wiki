@@ -57,7 +57,7 @@ public interface UserDinger {
 <!DOCTYPE dinger SYSTEM "dinger.dtd">
 <!DOCTYPE dinger PUBLIC "-//AnswerAIL//DTD Dinger 2.0//EN" "dinger.dtd">
 
-<dinger namespace="com.lrqkl.sdk.core.dinger.UserDinger">
+<dinger namespace="com.jaemon.demo.dinger.UserDinger">
 
 	<message id="success" type="TEXT">
 		<body>
