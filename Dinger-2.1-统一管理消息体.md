@@ -1,7 +1,7 @@
-# 使用XML标签方式统一管理消息体
-## 配置文件配置
+# 一、使用XML标签方式统一管理消息体
+## 1. 配置文件配置
 
-### 钉钉机器人配置方式
+### 1.1 钉钉机器人配置方式
 ```yaml
 spring:
   dinger:
@@ -14,7 +14,7 @@ spring:
         secret: AEQ74a9039ai01f2ljm017b90ycye9asg6335f97c658ff37ff371ec8120581c7f09
 ```
 
-### 企业微信机器人配置方式
+### 1.2 企业微信机器人配置方式
 ```yaml
 spring:
   dinger:
@@ -27,7 +27,7 @@ spring:
 ```
 
 
-## 启动类引入DingerScan注解
+## 2. 启动类引入DingerScan注解
 ```java
 @SpringBootApplication
 @DingerScan(basePackages = "com.jaemon.demo.dinger")
@@ -39,7 +39,7 @@ public class DemoApplication {
 ```
 
 
-## 定义Dinger层
+## 3. 定义Dinger层
 ```java
 package com.jaemon.demo.dinger;
 
@@ -51,7 +51,7 @@ public interface UserDinger {
 ```
 
 
-## UserDinger.xml
+## 4. UserDinger.xml
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE dinger SYSTEM "dinger.dtd">
@@ -90,10 +90,10 @@ public interface UserDinger {
 	</message>
 </dinger>
 ```
-> 路径位置： resources/dinger/UserDinger.xml
+> 路径位置： `resources/dinger/UserDinger.xml`
 
 
-## 使用Dinger
+## 5. 使用Dinger
 ```java
 @Component
 @Slf4j
@@ -117,9 +117,9 @@ public class AppInit implements InitializingBean {
 &nbsp;
 
 
-# 使用注解方式统一管理消息体
-## 配置文件配置
-### 钉钉机器人配置方式
+# 二、使用注解方式统一管理消息体
+## 1. 配置文件配置
+### 1.1 钉钉机器人配置方式
 ```yaml
 spring:
   dinger:
@@ -131,7 +131,7 @@ spring:
         secret: AEQ74a9039ai01f2ljm017b90ycye9asg6335f97c658ff37ff371ec8120581c7f09
 ```
 
-### 企业微信机器人配置方式
+### 1.2 企业微信机器人配置方式
 ```YAML
 spring:
   dinger:
@@ -143,7 +143,7 @@ spring:
 ```
 
 
-## 启动类引入DingerScan注解
+## 2. 启动类引入DingerScan注解
 ```java
 @SpringBootApplication
 @DingerScan(basePackages = "com.jaemon.demo.dinger")
@@ -156,7 +156,7 @@ public class DemoApplication {
 ```
 
 
-## 定义Dinger层
+## 3. 定义Dinger层
 ```java
 package com.jaemon.demo.dinger;
 
@@ -175,7 +175,7 @@ public interface UserDinger {
 ```
 
 
-## 使用Dinger
+## 4. 使用Dinger
 ```java
 @Component
 public class AppInit implements InitializingBean {
