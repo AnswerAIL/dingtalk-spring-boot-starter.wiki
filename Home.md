@@ -1,35 +1,23 @@
-# Welcome to the dingtalk-spring-boot-starter wiki!
+# Welcome to the Dinger(叮鸽) wiki!
 
+[![Dinger Logo](https://gitee.com/jaemon/docs/raw/master/dinger.png)](https://github.com/AnswerAIL/dingtalk-spring-boot-starter)
 
 ***
 
 &nbsp;
 
 ## 环境要求 
- - SpringBoot版本： SpringBoot 2.x(建议`springboot 2.1.5.RELEASE及以上`)
- - JDK版本： 1.8及以上
-
-> SpringBoot 1.x请使用 3.0.0-SP1 版本(建议`springboot 1.3.1.RELEASE`及以上版本)
+ - SpringBoot版本： ![SpringBoot](https://img.shields.io/badge/springboot-1.x%20&%202.x-green?logo=appveyor)
+ - JDK版本： ![JDK](https://img.shields.io/badge/JDK-%3E=1.8-green?logo=appveyor)
 
 &nbsp;
 
 ## 变更日志
- - [版本变更日志](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dingtalk-Upgrade-Log)
+ - [版本变更日志](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-Upgrade-Log)
 
 &nbsp;
 
-## 版本使用文档
-- [DingTalk 1.x 使用文档](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Docs-for-DingTalk-1.x)
-- [DingTalk 2.x 使用文档](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Docs-for-DingTalk-2.x)
-- [DingTalk 3.x 使用文档](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Docs-for-DingTalk-3.x)
+## DingTalk使用文档
+ - [DingTalk-Documents](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/DingTalk-Documents)
 
-&nbsp;
-
-## 快速入门文档
-- [Getting Started V1.x](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Getting-Started-V1.x)
-- [Getting Started V2.x](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Getting-Started-V2.x)
-
-&nbsp;
-
-## 升级文档
-- [DingTalk 2.x升级到DingTalk 3.x](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Upgrade-docs-for-2.x-to-3.x)
+> 说明： `DingTalk作为Dinger的前身，只对钉钉群机器人消息发送功能进行支持`。
