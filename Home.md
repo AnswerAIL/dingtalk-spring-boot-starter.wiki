@@ -2,7 +2,6 @@
 
 [![Dinger Logo](https://gitee.com/jaemon/docs/raw/master/dinger.png)](https://github.com/AnswerAIL/dingtalk-spring-boot-starter)
 
-***
 
 &nbsp;
 
