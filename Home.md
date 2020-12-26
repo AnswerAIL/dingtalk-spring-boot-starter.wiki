@@ -28,10 +28,9 @@
 ### 2. Gradle方式
 ```groovy
 compile group: 'com.github.answerail', name: 'dinger-spring-boot-starter', version: '${dinger.version}'
-
 ```
 
-> [dinger.version版本号取值](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-1.1-Upgrade-Log)
+[dinger.version版本号取值](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-1.1-Upgrade-Log)
 
 &nbsp;
 
