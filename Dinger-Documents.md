@@ -1,4 +1,4 @@
-# 交互使用钉钉和企业微信
+# 1. 交互使用钉钉和企业微信
 ## 配置文件配置
 ```yaml
 spring:
@@ -35,7 +35,7 @@ public class AppInit implements InitializingBean {
 
 &nbsp;
 
-# 使用注解方式统一管理消息体
+# 2. 使用注解方式统一管理消息体
 ## 配置文件配置
 ### 钉钉机器人配置方式
 ```yaml
