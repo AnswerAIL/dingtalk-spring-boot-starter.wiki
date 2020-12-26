@@ -1,4 +1,6 @@
-[![Dinger Logo](https://gitee.com/jaemon/docs/raw/master/dinger.png)](https://github.com/AnswerAIL/dingtalk-spring-boot-starter)
+<div align=center><img src="https://gitee.com/jaemon/docs/raw/master/dinger.png"/></div>
+&nbsp;
+
 # Welcome to the Dinger(叮鸽) wiki!
 
 &nbsp;
