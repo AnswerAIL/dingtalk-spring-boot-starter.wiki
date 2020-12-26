@@ -1,7 +1,7 @@
 # 多机器人配置
 由于[钉钉](https://ding-doc.dingtalk.com/doc#/serverapi3/pghqkk)和[企业微信](https://work.weixin.qq.com/api/doc/90000/90136/91770)有消息发送频率限制-每个机器人每分钟最多发送20条，这种限制可能导致消息发送失败的问题，而`多机器人配置`就是为了解决这种情况的。
 
-## 全局开启多机器人
+## 一、全局开启多机器人配置
 ### 1. 启用多机器人配置功能
 ```java
 @SpringBootApplication
@@ -51,7 +51,47 @@ public class DingTalkMultiHandler implements DingerConfigHandler {
 &nbsp;
 
 
-## 系统默认四种AlgorithmHandler算法
+
+## 二、Dinger级别开启多机器人配置
+### 1. 启用多机器人配置功能
+```java
+@SpringBootApplication
+@DingerScan(basePackages = "com.jaemon.demo.dinger")
+// 启用多机器人配置功能
+@EnableMultiDinger
+public class DemoApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(DemoApplication.class, args);
+    }
+}
+```
+
+
+### 2. Dinger层配置
+```java
+// 为UserDinger配置多机器人功能
+@MultiHandler(
+        @MultiDinger(
+            dinger = DingerType.DINGTALK, 
+            handler = DingTalkMultiHandler.class)
+)
+public interface UserDinger {
+    @DingerText(value = "恭喜用户${loginName}登录成功!")
+    DingerResponse success(@Parameter("loginName") String userName);
+
+    @DingerMarkdown(
+            value = "#### 用户登录通知\n - 用户Id： ${userId}\n - 用户名： ${userName}",
+            title = "用户登录反馈"
+    )
+    DingerResponse failed(long userId, String userName);
+}
+```
+
+> **@Dinger中指定的Dinger类型如果和@MultiHandler中不一致会致使多机器配置失效而选择默认配置发送**
+
+&nbsp;
+
+## 三、系统默认四种AlgorithmHandler算法
 - **DefaultHandler**： 返回默认使用的机器人账号
 - **DingerHandler**： 消息频率限制-每个机器人每分钟最多发送20条算法
   - 每分钟发送次数可通过启动参数进行更改`-Dmulti.dinger.minute.limit.count=10`
