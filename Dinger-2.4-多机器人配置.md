@@ -1,10 +1,14 @@
+# 多机器人配置
+由于[钉钉](https://ding-doc.dingtalk.com/doc#/serverapi3/pghqkk)和[企业微信](https://work.weixin.qq.com/api/doc/90000/90136/91770)有消息发送频率限制-每个机器人每分钟最多发送20条，这种限制可能导致消息发送失败的问题，而`多机器人配置`就是为了解决这种情况的。
 
-
+## 使用案例
+### 1. 启用多机器人配置功能
 ```java
 @SpringBootApplication
 @DingerScan(basePackages = "com.jaemon.demo.dinger")
+// 启用多机器人配置功能
 @EnableMultiDinger(
-    	// 对钉钉的发送使用多机器人配置
+    	// 启用钉钉多机器人配置
         @MultiDinger(
             dinger = DingerType.DINGTALK, 
             handler = DingTalkMultiHandler.class
@@ -17,7 +21,7 @@ public class DemoApplication {
 }
 ```
 
-
+### 2. 配置机器人信息及多机器人使用算法
 ```java
 public class DingTalkMultiHandler implements DingerConfigHandler {
     @Override
@@ -43,4 +47,9 @@ public class DingTalkMultiHandler implements DingerConfigHandler {
     }
 }
 ```
+
+&nbsp;
+
+
+
 
