@@ -1,7 +1,5 @@
-# Welcome to the Dinger(叮鸽) wiki!
-
 [![Dinger Logo](https://gitee.com/jaemon/docs/raw/master/dinger.png)](https://github.com/AnswerAIL/dingtalk-spring-boot-starter)
-
+# Welcome to the Dinger(叮鸽) wiki!
 
 &nbsp;
 
