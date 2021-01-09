@@ -13,7 +13,7 @@
 &nbsp;
 
 ## 图文、Link类型入门
-![dinger version](https://img.shields.io/badge/support version->=1.1.0-green?logo=appveyor)
+![dinger version](https://img.shields.io/badge/support%20version-%3E=1.1.0-green?logo=appveyor)
 
 ### 一、配置文件配置
 ```yaml
