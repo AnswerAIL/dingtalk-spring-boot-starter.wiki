@@ -10,7 +10,7 @@
 
 ## 环境要求 
  - SpringBoot版本： ![SpringBoot](https://img.shields.io/badge/springboot-1.x%20&%202.x-green?logo=appveyor)
- - JDK版本： ![JDK](https://img.shields.io/badge/JDK-%3E=1.8-green?logo=appveyor)
+ - JDK版本： ![JDK](https://img.shields.io/badge/JDK-1.8+-green?logo=appveyor)
 
 
 &nbsp;
