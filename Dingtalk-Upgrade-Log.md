@@ -14,12 +14,12 @@
 | - [2.0.3](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/2.0.3-RELEASE) | 2020-10-14 | M fixed [Issues #2](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/2)  |
 | - [2.0.4](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/2.0.4-RELEASE) | 2020-10-18 | M fixed [Issues #3](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/3) && 部分存在缺陷  |
 | - [2.0.5](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/2.0.5-RELEASE) | 2020-11-11 | + 支持动态配置机器人信息(`DingerHelper.assignDinger`)  |
-| - 2.0.6 | 2021-01-26 | M fixed [Issues #10](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/10)修复xml配置下打包时读取文件异常  |
+| - 2.0.6 | 2021-01-26 | M fixed [Issues #10](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/10) 修复xml配置下打包时读取文件异常  |
 | **DingTalk 3.x** | - | [V3.X使用文档](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Docs-for-DingTalk-3.x) |
 | - [3.0.0](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/3.0.0-RELEASE) | 2020-11-22 | + 支持多机器人配置切换  |
 | - [3.1.0](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/3.1.0-RELEASE) | 2020-12-12 | M 完善多机器人配置功能<br /> M 使用springboot内置序列化工具jackson |
 | - [3.1.1](https://github.com/AnswerAIL/dingtalk-spring-boot-starter) | 2020-12-20 | + 支持devtools, fixed gitee [Issues #I29N15](https://gitee.com/jaemon/dingtalk-spring-boot-starter/issues/I29N15) |
-| - 3.1.2 | 2021-01-26 | M fixed [Issues #10](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/10)修复xml配置下打包时读取文件异常 |
+| - 3.1.2 | 2021-01-26 | M fixed [Issues #10](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/10) 修复xml配置下打包时读取文件异常 |
 
 &nbsp;
 
@@ -27,4 +27,4 @@
 | 版本号        | 发布日期       | 变更说明                                   |
 | ------------- | ---------- | ------------------------------------------ |
 | - [3.0.0-SP1](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/3.0.0-SP1) | 2020-12-12 | + 适配springboot1.x版本(springboot1.x 建议`1.3.1.RELEASE`及以上)  |
-| - 3.0.1-SP1 | 2021-01-26 | M fixed [Issues #10](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/10)修复xml配置下打包时读取文件异常  |
+| - 3.0.1-SP1 | 2021-01-26 | M fixed [Issues #10](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/10) 修复xml配置下打包时读取文件异常  |
