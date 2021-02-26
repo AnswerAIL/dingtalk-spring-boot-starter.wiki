@@ -41,11 +41,10 @@ compile group: 'com.github.answerail', name: 'dinger-spring-boot-starter', versi
 
 &nbsp;
 
-
-***
-所有以Dinger开头的为Dinger组件相关文档，除此之外为DingTalk组件文档。
-***
-
+### Dinger & DingTalk
+ - 本项目包含Dinger和DingTalk两种中间件。
+ - WIKI文档文件名以 **Dinger-X.X** 开头的均为Dinger组件相关文档，除此之外为DingTalk组件文档。
+ - Dinger支持钉钉和企业微信两种群机器人，DingTalk只支持钉钉机器人功能，推荐使用Dinger。
 
 &nbsp;
 
