@@ -59,35 +59,35 @@ public interface UserDinger {
 
 <dinger namespace="com.jaemon.demo.dinger.UserDinger">
 
-	<message id="success" type="TEXT">
-		<body>
-			<content>
-				恭喜用户${loginName}登录成功!
-			</content>
+    <message id="success" type="TEXT">
+        <body>
+            <content>
+                恭喜用户${loginName}登录成功!
+            </content>
 
-			<!-- @所有人 -->
-			<phones atAll="true" />
-		</body>
-	</message>
+            <!-- @所有人 -->
+            <phones atAll="true" />
+        </body>
+    </message>
 
 
-	<message id="failed" type="MARKDOWN">
-		<body>
-			<!-- 注意:
-					1. 当发送消息类型为markdown时, title 属性必填
-					2. 如果需要@指定成员，markdown消息内容中必须带@成员, eg: @13520201226
-			-->
-			<content title="用户登录反馈">
-				#### 用户登录通知 @13520201226
-				- 用户Id： ${userId}
-				- 用户名： ${userName}
-			</content>
+    <message id="failed" type="MARKDOWN">
+        <body>
+            <!-- 注意:
+                    1. 当发送消息类型为markdown时, title 属性必填
+                    2. 如果需要@指定成员，markdown消息内容中必须带@成员, eg: @13520201226
+            -->
+            <content title="用户登录反馈">
+                #### 用户登录通知 @13520201226
+                - 用户Id： ${userId}
+                - 用户名： ${userName}
+            </content>
 			
-			<phones>
-				<phone value="13520201226"/>
-			</phones>
-		</body>
-	</message>
+            <phones>
+                <phone value="13520201226"/>
+            </phones>
+        </body>
+    </message>
 </dinger>
 ```
 > 路径位置： `resources/dinger/UserDinger.xml`
