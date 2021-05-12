@@ -1,4 +1,4 @@
-## Dinger
+## Dinger开发手册
 ### Getting Started
 * [快速使用Dinger](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-2.0-%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8Dinger)
 ### Developer Guides
@@ -15,7 +15,7 @@
 
 &nbsp;
 
-## DingTalk
+## DingTalk开发手册
 ### Getting Started
 * [快速使用DingTalk 1.X](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Getting-Started-V1.x)
 * [快速使用DingTalk 2.X](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Getting-Started-V2.x)
