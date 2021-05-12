@@ -1,7 +1,6 @@
 ## Dinger
 ### Getting Started
 * [快速使用Dinger](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-2.0-%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8Dinger)
-
 ### Developer Guides
 * [注解说明](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-1.2-%E6%B3%A8%E8%A7%A3%E8%AF%B4%E6%98%8E)
 * [个性化配置项](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-1.3-%E4%B8%AA%E6%80%A7%E5%8C%96%E9%85%8D%E7%BD%AE%E9%A1%B9)
@@ -14,8 +13,6 @@
 ### Information
 * [Dinger Upgrade Log](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-1.1-Upgrade-Log)
 
-&nbsp;
-***
 &nbsp;
 
 ## DingTalk
