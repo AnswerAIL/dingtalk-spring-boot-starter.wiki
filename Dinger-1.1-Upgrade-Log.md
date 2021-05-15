@@ -4,5 +4,5 @@
 | **1.0.1**       | 2021-01-01 | M 修复部分存在缺陷<br /> M 优化Dinger定义 | 571cd157aa29516cfb828669da53f175abe2f4b0 |
 | **1.1.0**       | 2021-01-10 | + 支持图文、Link类型消息                  | 49ba2036ebb170deae1ba67872771cccb5603a29 |
 | **1.1.1-beta1** | 2021-04-01 | M 优化扫描器处理逻辑                      | 9ed58c001ed209ead743051452652dd92dcab181 |
-| **1.1.1**       | 2021-05-15 | 无变动                                    | 0aef57924a05b1231e033bcdce5d62680a4b0326 |
+| **[1.1.1](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/v1.1.1)**       | 2021-05-15 | 无变动                                    | 0aef57924a05b1231e033bcdce5d62680a4b0326 |
 
