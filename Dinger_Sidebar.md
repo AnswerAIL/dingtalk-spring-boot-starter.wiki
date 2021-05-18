@@ -13,6 +13,9 @@
 ### Information
 * [Dinger Upgrade Log](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-1.1-Upgrade-Log)
 
+### Examples
+* [统一管理消息体使用示例](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-3.0-%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%E6%B6%88%E6%81%AF%E4%BD%93%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B)
+
 &nbsp;
 
 ## DingTalk开发手册
