@@ -6,4 +6,4 @@
 | **1.1.1-beta1** | 2021-04-01 | M 优化扫描器处理逻辑                      | 9ed58c001ed209ead743051452652dd92dcab181 |
 | **[1.1.1](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/v1.1.1)**       | 2021-05-15 | 无变动                                    | 0aef57924a05b1231e033bcdce5d62680a4b0326 |
 | -                |            | | |
-| **1.2.0-beta1**  | 2021-05-20 | M 解析逻辑优化 | f2abb4b8e08c6224a2197af7ea7505c848dcb3b0 |
+| **1.2.0-beta1**  | 2021-05-20 | M Dinger解析逻辑优化 | f2abb4b8e08c6224a2197af7ea7505c848dcb3b0 |
