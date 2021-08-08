@@ -7,4 +7,4 @@
 | **[1.1.1](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/releases/tag/v1.1.1)**       | 2021-05-15 | 无变动                                    | 0aef57924a05b1231e033bcdce5d62680a4b0326 |
 | -                |            | | |
 | **1.2.0-beta1**  | 2021-05-20 | M Dinger解析逻辑优化 | f2abb4b8e08c6224a2197af7ea7505c848dcb3b0 |
-| **1.2.X**        | 2021-08-08 | 无变动              | 04fd6de34fb3a12bdd6f3241ded7fddade6d8317 |
+| **1.2.0**        | 2021-08-08 | 无变动              | 04fd6de34fb3a12bdd6f3241ded7fddade6d8317 |
