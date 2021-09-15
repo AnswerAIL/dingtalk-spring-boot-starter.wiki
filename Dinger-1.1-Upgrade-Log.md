@@ -8,4 +8,5 @@
 | -                |            | | |
 | **1.2.0-beta1**  | 2021-05-20 | M Dinger解析逻辑优化 | f2abb4b8e08c6224a2197af7ea7505c848dcb3b0 |
 | **1.2.0**        | 2021-08-08 | 无变动              | 04fd6de34fb3a12bdd6f3241ded7fddade6d8317 |
-| **1.2.1.beta**   | 2021-08-29 | M 修复集成Nacos动态修改配置导致dinger返回D201错误码问题  | b4db2fbe70bc4262ff8135ccadc1f9e354484cb7 |
+| **1.2.1-beta**   | 2021-08-29 | M 修复集成Nacos动态修改配置导致dinger返回D201错误码问题  | b4db2fbe70bc4262ff8135ccadc1f9e354484cb7 |
+| **1.2.1-beta1**  | 2021-09-15 | fixed [Issues #13] | ff49c0d0d36152a818e4a179ac119695d62a4138 |
