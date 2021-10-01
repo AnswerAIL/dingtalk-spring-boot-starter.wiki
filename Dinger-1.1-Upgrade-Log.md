@@ -10,3 +10,5 @@
 | **1.2.0**        | 2021-08-08 | 无变动              | 04fd6de34fb3a12bdd6f3241ded7fddade6d8317 |
 | **1.2.1-beta**   | 2021-08-29 | M 修复集成Nacos动态修改配置导致dinger返回D201错误码问题  | b4db2fbe70bc4262ff8135ccadc1f9e354484cb7 |
 | **1.2.1-beta1**  | 2021-09-15 | fixed [Issues #13](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/13) | ff49c0d0d36152a818e4a179ac119695d62a4138 |
+| **1.2.1**        | 2021-09-30 | 无变动              | 040dc77520a4c60d17c38cc6474966517636b45d |
+
