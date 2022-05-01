@@ -12,6 +12,6 @@
 | **1.2.1-beta1**  | 2021-09-15 | fixed [Issues #13](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/issues/13) | ff49c0d0d36152a818e4a179ac119695d62a4138 |
 | **1.2.1**        | 2021-09-30 | 无变动              | 040dc77520a4c60d17c38cc6474966517636b45d |
 | -                |            | | |
-| **1.3.0**        | 2022-05-01 | + 支持自定义客户端<br /> M jacksong-databind升级到2.13.2.2版本 | 6af2c6e35483eb1f27bf31e9113217bdc49c5b5e |
+| **1.3.0**        | 2022-05-01 | + 支持自定义客户端<br /> M jackson-databind升级到2.13.2.2版本 | 6af2c6e35483eb1f27bf31e9113217bdc49c5b5e |
 
 
