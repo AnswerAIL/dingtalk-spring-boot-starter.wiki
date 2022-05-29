@@ -15,7 +15,7 @@
 
 ### Examples
 * [统一管理消息体使用示例](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-3.0-%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%E6%B6%88%E6%81%AF%E4%BD%93%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B)
-* [飞书群机器人使用注意说明](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-3.0-%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%E6%B6%88%E6%81%AF%E4%BD%93%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B)
+* [飞书群机器人使用注意说明](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/wiki/Dinger-3.1-%E9%A3%9E%E4%B9%A6%E7%BE%A4%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%B3%A8%E6%84%8F%E8%AF%B4%E6%98%8E)
 
 &nbsp;
 
