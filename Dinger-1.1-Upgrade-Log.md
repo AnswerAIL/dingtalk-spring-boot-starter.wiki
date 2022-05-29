@@ -13,5 +13,7 @@
 | **1.2.1**        | 2021-09-30 | 无变动              | [040dc77](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/commit/040dc77520a4c60d17c38cc6474966517636b45d) |
 | -                |            | | |
 | **1.3.0**        | 2022-05-01 | + 支持自定义客户端<br /> M jackson-databind升级到2.13.2.2版本 | [6af2c6e](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/commit/6af2c6e35483eb1f27bf31e9113217bdc49c5b5e) |
+| -                |            | | |
+| **2.0.0**        | 2022-05-28 | + 支持飞书文本消息<br /> M 依赖包版本升级 | [9f77352](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/commit/9f7735243a6edf1c48845981f52f43af68cc6706) |
 
 
