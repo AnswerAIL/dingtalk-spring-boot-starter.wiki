@@ -15,6 +15,6 @@
 | **1.3.0**        | 2022-05-01 | + 支持自定义客户端<br /> M jackson-databind升级到2.13.2.2版本 | [6af2c6e](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/commit/6af2c6e35483eb1f27bf31e9113217bdc49c5b5e) |
 | -                |            | | |
 | **2.0.0**        | 2022-05-28 | + 支持飞书群机器人发送文本消息类型<br /> M 依赖包版本升级 | [9f77352](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/commit/9f7735243a6edf1c48845981f52f43af68cc6706) |
-| @DingerPhone | 指定需要@的人员(电话)信息 | XXXDinger.java接口层接口方法参数上,since v2.1.0 |
+| **2.1.0-beta**        | 2022-10-16 | + 支持@人员信息参数设置<br /> M 依赖包版本升级 | [82b89f4](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/commit/82b89f437ead107ccfaf084d67f62c429369246b) |
 
 
