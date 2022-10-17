@@ -14,4 +14,5 @@
 | @Parameter | 如果消息体中使用的`参数变量和方法定义的参数名称不一致`，可使用该注解进行个性化设置参数变量名称 | XXXDinger.java接口层接口方法参数上 |
 | @EnableMultiDinger | 启动多钉钉机器人配置         | 在SpringBoot启动类中定义使用 |
 | @MultiHandler | 为Dinger层指定对应的多机器人处理器 | XXXDinger.java接口类上 |
+| @DingerPhone | 指定需要@的人员(电话)信息 | XXXDinger.java接口层接口方法参数上,since v2.1.0 |
 
