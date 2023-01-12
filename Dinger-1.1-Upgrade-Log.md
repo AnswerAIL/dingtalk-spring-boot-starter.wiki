@@ -16,5 +16,6 @@
 | -                |            | | |
 | **2.0.0**        | 2022-05-28 | + 支持飞书群机器人发送文本消息类型<br /> M 依赖包版本升级 | [9f77352](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/commit/9f7735243a6edf1c48845981f52f43af68cc6706) |
 | **2.1.0-beta**        | 2022-10-16 | + 支持@人员信息参数设置<br /> M 依赖包版本升级 | [82b89f4](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/commit/82b89f437ead107ccfaf084d67f62c429369246b) |
+| **2.1.0**        | 2023-01-12 | M 依赖包版本升级 | [be59fc3](https://github.com/AnswerAIL/dingtalk-spring-boot-starter/commit/be59fc3a6e44b2165f7d645631ad0d9a7fa1ca97) |
 
 
